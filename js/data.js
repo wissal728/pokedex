@@ -57,11 +57,12 @@ function formatNumber(id) {
  *   - le nom français n'est pas toujours le premier du tableau : cherche-le par sa langue ;
  *   - s'il n'y a pas de nom français, renvoie "".
  *
- * @param {{language: string, name: string}[]} names
+ * @param {{language: string, name:  string}[]} names
  * @returns {string}
  */
 function getFrenchName(names) {
-  // TODO ★ À toi de jouer. Pourquoi et indices : page de l'étape 1, section « getFrenchName ».
+ const frenchNameObj= names.find(nameObj=> nameObj.language==='fr');
+ return frenchNameObj ? frenchNameObj.name : '';
 }
 
 /**
