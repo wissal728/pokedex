@@ -19,10 +19,10 @@ Quand je bloquais, mon réflexe a été de séparer le problème : vérifier si 
 
 - Étape 10 (bonus Docker Hub) : non réalisée par manque de temps (pas de publication d'image ni de image: dans compose.yaml). Si je devais la faire, je réfléchirais d'abord à la plateforme (linux/amd64 pour les serveurs) et à ce qui est vraiment nécessaire dans l'image avant de pousser.
 
-## Ce que j'ajouterais pour la relecture
+## Ce que j'ajouterais 
 - **Ce qui reste à vérifier** : je n'ai pas eu le temps de tout retester après mes derniers ajustements, donc certains points peuvent encore être incomplets.
 - **Ce que je ferais autrement** : prendre des notes courtes au fil de l'eau sur chaque branche (`day-1`, `day-2`, `day-3`) et vérifier mes commits/push avant la fin de séance.
 - **Sécurité / fiabilité** : garder config.php hors du dépôt (mots de passe/réglages locaux) et ne pas mettre de nom d'image Docker Hub non publiée dans compose.yaml pour éviter de casser le démarrage.
 
 ## Merci 
-Merci beaucoup pour votre relecture et le temps passé sur mon dépôt — vos explications sur Docker et PHP m'ont vraiment aidée à mieux comprendre la logique d'ensemble, même si j'ai eu du mal par moments (c'était ma première fois avec ces outils). C'était une semaine très riche .
+Merci beaucoup pour le temps passé sur mon dépôt — vos explications sur Docker et PHP m'ont vraiment aidée à mieux comprendre la logique d'ensemble, même si j'ai eu du mal par moments (c'était ma première fois avec ces outils). C'était une semaine très riche .
